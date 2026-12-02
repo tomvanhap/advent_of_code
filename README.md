@@ -6,3 +6,5 @@ Solutions and puzzle inputs for Advent of Code.
 
 - **Day 1: Dusty Shed** — [`day1/solution.py`](day1/solution.py) | [`day1/input.txt`](day1/input.txt)
   - Run: `python day1/solution.py`
+- **Day 2: Fulminating Farmland** — [`day2/solution.py`](day2/solution.py) | [`day2/input.txt`](day2/input.txt)
+  - Run: `python day2/solution.py`

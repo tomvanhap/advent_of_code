@@ -8,3 +8,5 @@ Solutions and puzzle inputs for Advent of Code.
   - Run: `python day1/solution.py`
 - **Day 2: Fulminating Farmland** — [`day2/solution.py`](day2/solution.py) | [`day2/input.txt`](day2/input.txt)
   - Run: `python day2/solution.py`
+- **Day 3: Foggy Forest** — [`day3/solution.py`](day3/solution.py) | [`day3/input.txt`](day3/input.txt)
+  - Run: `python day3/solution.py`

@@ -10,3 +10,5 @@ Solutions and puzzle inputs for Advent of Code.
   - Run: `python day2/solution.py`
 - **Day 3: Foggy Forest** — [`day3/solution.py`](day3/solution.py) | [`day3/input.txt`](day3/input.txt)
   - Run: `python day3/solution.py`
+- **Day 4: Perilous Pier** — [`day4/solution.py`](day4/solution.py) | [`day4/input.txt`](day4/input.txt)
+  - Run: `python day4/solution.py`

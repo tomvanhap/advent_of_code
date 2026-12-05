@@ -12,3 +12,5 @@ Solutions and puzzle inputs for Advent of Code.
   - Run: `python day3/solution.py`
 - **Day 4: Perilous Pier** — [`day4/solution.py`](day4/solution.py) | [`day4/input.txt`](day4/input.txt)
   - Run: `python day4/solution.py`
+- **Day 5: Rhythmic Factory** — [`day5/solution.py`](day5/solution.py) | [`day5/input.txt`](day5/input.txt)
+  - Run: `python day5/solution.py`

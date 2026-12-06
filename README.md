@@ -14,3 +14,5 @@ Solutions and puzzle inputs for Advent of Code.
   - Run: `python day4/solution.py`
 - **Day 5: Rhythmic Factory** — [`day5/solution.py`](day5/solution.py) | [`day5/input.txt`](day5/input.txt)
   - Run: `python day5/solution.py`
+- **Day 6: Obscured Airfield** — [`day6/solution.py`](day6/solution.py) | [`day6/input.txt`](day6/input.txt)
+  - Run: `python day6/solution.py`

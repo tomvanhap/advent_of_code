@@ -16,3 +16,5 @@ Solutions and puzzle inputs for Advent of Code.
   - Run: `python day5/solution.py`
 - **Day 6: Obscured Airfield** — [`day6/solution.py`](day6/solution.py) | [`day6/input.txt`](day6/input.txt)
   - Run: `python day6/solution.py`
+- **Day 7: Lava Flows** — [`day7/solution.py`](day7/solution.py) | [`day7/input.txt`](day7/input.txt)
+  - Run: `python day7/solution.py`

@@ -18,3 +18,5 @@ Solutions and puzzle inputs for Advent of Code.
   - Run: `python day6/solution.py`
 - **Day 7: Lava Flows** — [`day7/solution.py`](day7/solution.py) | [`day7/input.txt`](day7/input.txt)
   - Run: `python day7/solution.py`
+- **Day 8: Word Pass** — [`day8/solution.py`](day8/solution.py) | [`day8/input.txt`](day8/input.txt)
+  - Run: `python day8/solution.py`

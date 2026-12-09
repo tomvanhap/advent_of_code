@@ -20,3 +20,5 @@ Solutions and puzzle inputs for Advent of Code.
   - Run: `python day7/solution.py`
 - **Day 8: Word Pass** — [`day8/solution.py`](day8/solution.py) | [`day8/input.txt`](day8/input.txt)
   - Run: `python day8/solution.py`
+- **Day 9: Peaceful Parlor** — [`day9/solution.py`](day9/solution.py) | [`day9/input.txt`](day9/input.txt)
+  - Run: `python day9/solution.py`

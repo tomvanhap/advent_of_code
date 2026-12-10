@@ -22,3 +22,5 @@ Solutions and puzzle inputs for Advent of Code.
   - Run: `python day8/solution.py`
 - **Day 9: Peaceful Parlor** — [`day9/solution.py`](day9/solution.py) | [`day9/input.txt`](day9/input.txt)
   - Run: `python day9/solution.py`
+- **Day 10: Icy Expanse** — [`day10/solution.py`](day10/solution.py) | [`day10/input.txt`](day10/input.txt)
+  - Run: `python day10/solution.py`

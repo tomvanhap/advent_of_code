@@ -24,3 +24,5 @@ Solutions and puzzle inputs for Advent of Code.
   - Run: `python day9/solution.py`
 - **Day 10: Icy Expanse** — [`day10/solution.py`](day10/solution.py) | [`day10/input.txt`](day10/input.txt)
   - Run: `python day10/solution.py`
+- **Day 11: Sprawling Warehouse** — [`day11/solution.py`](day11/solution.py) | [`day11/input.txt`](day11/input.txt)
+  - Run: `python day11/solution.py`

@@ -26,3 +26,5 @@ Solutions and puzzle inputs for Advent of Code.
   - Run: `python day10/solution.py`
 - **Day 11: Sprawling Warehouse** — [`day11/solution.py`](day11/solution.py) | [`day11/input.txt`](day11/input.txt)
   - Run: `python day11/solution.py`
+- **Day 12: Unfathomable Workshop** — [`day12/solution.py`](day12/solution.py) | [`day12/input.txt`](day12/input.txt)
+  - Run: `python day12/solution.py`
